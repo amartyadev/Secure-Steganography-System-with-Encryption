@@ -1,0 +1,7 @@
+opencv-python>=4.8.0
+numpy>=1.24.0
+pycryptodome>=3.19.0
+PyQt5>=5.15.9
+pydub>=0.25.1
+imageio-ffmpeg>=0.4.9
+matplotlib>=3.7.0
